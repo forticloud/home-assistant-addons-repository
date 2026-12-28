@@ -14,11 +14,7 @@ However, if the repository is missing on your setup, adding this add-ons
 repository to your Home Assistant instance is pretty easy. In the
 Home Assistant add-on store, a possibility to add a repository is provided.
 
-Use the following URL to add this repository:
 
-```txt
-https://github.com/BenoitAnastay/home-assistant-addons-repository
-```
 
 ## Releases
 
