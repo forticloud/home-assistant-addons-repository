@@ -1,7 +1,7 @@
-name: Paperless-ngx
-version: 4.0.6
-slug: paperless-ngx
-url: https://github.com/paperless-ngx/paperless-ngx
+name: Paperless-ngx-mariaDB
+version: 4.0.7
+slug: paperless-ngx-mariaDB
+url: https://github.com/forticloud/paperless-home-assistant-addon
 init: false
 ingress: true
 ingress_stream: true
